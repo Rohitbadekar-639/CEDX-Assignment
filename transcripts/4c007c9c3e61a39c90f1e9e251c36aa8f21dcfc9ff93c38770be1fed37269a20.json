@@ -1,0 +1,24 @@
+{
+  "agent": "worker",
+  "model": "gpt-4o-mini",
+  "prompt_version": "1.0",
+  "request": {
+    "id": "W-005",
+    "owner": "test",
+    "deadline": "2026-12-31",
+    "amount": 2000,
+    "category": "REVIEW",
+    "notes": "Routine review"
+  },
+  "response": {
+    "id": "W-005",
+    "processed_amount": 2000,
+    "category_normalized": "REVIEW",
+    "approval_required": false,
+    "confidence_score": 1.0,
+    "notes_summary": "Routine review"
+  },
+  "delivered_fields_hash": "sha256:4c007c9c3e61a39c90f1e9e251c36aa8f21dcfc9ff93c38770be1fed37269a20",
+  "timestamp": "2026-07-03T12:26:13.302389",
+  "response_hash": "sha256:4c007c9c3e61a39c90f1e9e251c36aa8f21dcfc9ff93c38770be1fed37269a20"
+}

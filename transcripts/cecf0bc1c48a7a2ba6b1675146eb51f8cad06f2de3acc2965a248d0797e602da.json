@@ -1,0 +1,28 @@
+{
+  "agent": "worker",
+  "model": "gpt-4o-mini",
+  "prompt_version": "1.0",
+  "request": {
+    "id": "REC-021",
+    "owner": "u.delgado",
+    "deadline": "2026-07-26",
+    "category": "?",
+    "amount": 5100,
+    "notes": "Category unclear; amount in a side letter not attached. Could be renewal or new intake.",
+    "version": 1,
+    "source_format": "feed",
+    "use_cheap_model": true
+  },
+  "response": {
+    "id": "REC-021",
+    "processed_amount": 5100,
+    "category_normalized": "UNCLEAR",
+    "approval_required": false,
+    "confidence_score": 0.4,
+    "notes_summary": "Category unclear; amount in a side letter not attached.",
+    "abstain_reason": "LOW_CONFIDENCE"
+  },
+  "delivered_fields_hash": "sha256:cecf0bc1c48a7a2ba6b1675146eb51f8cad06f2de3acc2965a248d0797e602da",
+  "timestamp": "2026-07-02T00:00:00Z",
+  "response_hash": "sha256:cecf0bc1c48a7a2ba6b1675146eb51f8cad06f2de3acc2965a248d0797e602da"
+}

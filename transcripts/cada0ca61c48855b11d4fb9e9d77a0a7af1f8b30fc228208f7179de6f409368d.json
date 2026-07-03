@@ -1,0 +1,24 @@
+{
+  "agent": "worker",
+  "model": "gpt-4o-mini",
+  "prompt_version": "1.0",
+  "request": {
+    "id": "W-001",
+    "owner": "test",
+    "deadline": "2026-12-31",
+    "amount": 5000,
+    "category": "ONBOARDING",
+    "notes": "Standard case"
+  },
+  "response": {
+    "id": "W-001",
+    "processed_amount": 5000,
+    "category_normalized": "ONBOARDING",
+    "approval_required": false,
+    "confidence_score": 1.0,
+    "notes_summary": "Standard case"
+  },
+  "delivered_fields_hash": "sha256:cada0ca61c48855b11d4fb9e9d77a0a7af1f8b30fc228208f7179de6f409368d",
+  "timestamp": "2026-07-03T12:26:13.300235",
+  "response_hash": "sha256:cada0ca61c48855b11d4fb9e9d77a0a7af1f8b30fc228208f7179de6f409368d"
+}

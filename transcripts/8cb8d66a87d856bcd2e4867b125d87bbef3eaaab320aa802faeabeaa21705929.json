@@ -1,0 +1,27 @@
+{
+  "agent": "worker",
+  "model": "gpt-4o-mini",
+  "prompt_version": "1.0",
+  "request": {
+    "id": "REC-011",
+    "owner": "k.banerjee",
+    "deadline": "2026-06-01",
+    "category": "REVIEW",
+    "amount": 4900,
+    "notes": "Was due earlier; still open.",
+    "version": 1,
+    "source_format": "feed",
+    "use_cheap_model": true
+  },
+  "response": {
+    "id": "REC-011",
+    "processed_amount": 4900,
+    "category_normalized": "REVIEW",
+    "approval_required": false,
+    "confidence_score": 1.0,
+    "notes_summary": "Was due earlier; still open."
+  },
+  "delivered_fields_hash": "sha256:8cb8d66a87d856bcd2e4867b125d87bbef3eaaab320aa802faeabeaa21705929",
+  "timestamp": "2026-07-02T00:00:00Z",
+  "response_hash": "sha256:8cb8d66a87d856bcd2e4867b125d87bbef3eaaab320aa802faeabeaa21705929"
+}

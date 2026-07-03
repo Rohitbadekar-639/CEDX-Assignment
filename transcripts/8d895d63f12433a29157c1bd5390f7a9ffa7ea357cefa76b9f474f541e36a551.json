@@ -1,0 +1,21 @@
+{
+  "agent": "worker",
+  "model": "gpt-4o-mini",
+  "prompt_version": "1.0",
+  "request": {
+    "id": "W-004",
+    "use_cheap_model": true
+  },
+  "response": {
+    "id": "W-004",
+    "processed_amount": null,
+    "category_normalized": "UNKNOWN",
+    "approval_required": false,
+    "confidence_score": 0.0,
+    "notes_summary": "",
+    "abstain_reason": "NO_TRANSCRIPT"
+  },
+  "delivered_fields_hash": "sha256:8d895d63f12433a29157c1bd5390f7a9ffa7ea357cefa76b9f474f541e36a551",
+  "timestamp": "2026-07-03T12:24:07.505108",
+  "response_hash": "sha256:8d895d63f12433a29157c1bd5390f7a9ffa7ea357cefa76b9f474f541e36a551"
+}

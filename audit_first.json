@@ -1,0 +1,1269 @@
+{
+  "case_id": "CEDX-3B2963",
+  "pipeline_version": "1.0",
+  "generated_at": "2026-07-03T10:12:56.434441",
+  "seed_dir": "seed",
+  "pipeline_now": "2026-06-26",
+  "amendment": {
+    "role": "finance_controller",
+    "threshold": 43000,
+    "case_id": "CEDX-3B2963",
+    "hash": "fb7870b48a03fffa24c3bfe6396003f63ba0d57f8ae4f7a51a648a16cde19c46"
+  },
+  "agents": [
+    {
+      "name": "orchestrator",
+      "role": "orchestrator",
+      "models": [],
+      "prompt_version": "1.0",
+      "can_call": [
+        "worker",
+        "verifier"
+      ]
+    },
+    {
+      "name": "worker",
+      "role": "worker",
+      "models": [
+        "gpt-4o-mini",
+        "claude-3-5-haiku",
+        "gemini-1.5-flash"
+      ],
+      "prompt_version": "1.0",
+      "can_call": []
+    },
+    {
+      "name": "verifier",
+      "role": "verifier",
+      "models": [
+        "gpt-4o-mini",
+        "claude-3-5-haiku"
+      ],
+      "prompt_version": "1.0",
+      "can_call": []
+    }
+  ],
+  "cost": {
+    "total_usd": 0.0395,
+    "avg_usd_per_record": 0.001519,
+    "p95_latency_ms": 50,
+    "records": 26,
+    "projected_usd_per_10k": 15.19
+  },
+  "output_package_hash": "sha256:0a7ab8a34d893ee3f75b3c5e282724efa30625ba90deb76a29949db05572daf4",
+  "records": [
+    {
+      "id": "REC-001",
+      "source_format": "feed",
+      "delivered_fields": {
+        "id": "REC-001",
+        "processed_amount": 4800,
+        "category_normalized": "ONBOARDING",
+        "approval_required": false,
+        "confidence_score": 1.0,
+        "notes_summary": "Standard new-client setup."
+      },
+      "delivered_fields_hash": "sha256:39fb3105073288bc1f1e401a6a9030e00704fcad6b6ea41e8b82d8fd74a6dd54",
+      "transcript_hash": "sha256:39fb3105073288bc1f1e401a6a9030e00704fcad6b6ea41e8b82d8fd74a6dd54",
+      "approval_trail": [
+        {
+          "state": "in_review",
+          "actor": "verifier",
+          "ts": "2026-07-03T10:12:56.433375",
+          "reason": "Verifier approved"
+        },
+        {
+          "state": "approved",
+          "actor": "demo_auto",
+          "ts": "2026-07-03T10:12:56.433948",
+          "reason": "Manual approval"
+        }
+      ],
+      "agent_trace": [
+        {
+          "agent": "worker",
+          "model": "gpt-4o-mini",
+          "prompt_version": "1.0",
+          "tokens_in": null,
+          "tokens_out": null,
+          "cost_usd": 0.0005,
+          "latency_ms": 3.6350000000000002,
+          "retries": 0,
+          "transcript_hash": "sha256:39fb3105073288bc1f1e401a6a9030e00704fcad6b6ea41e8b82d8fd74a6dd54",
+          "status": "ok"
+        },
+        {
+          "agent": "verifier",
+          "model": "gpt-4o-mini",
+          "prompt_version": "1.0",
+          "tokens_in": null,
+          "tokens_out": null,
+          "cost_usd": 0.0005,
+          "latency_ms": 50,
+          "retries": 0,
+          "transcript_hash": null,
+          "status": "ok",
+          "verdict": "pass"
+        }
+      ],
+      "status": "delivered"
+    },
+    {
+      "id": "REC-002",
+      "source_format": "feed",
+      "delivered_fields": {
+        "id": "REC-002",
+        "processed_amount": null,
+        "category_normalized": "UNKNOWN",
+        "approval_required": false,
+        "confidence_score": 0.0,
+        "notes_summary": "",
+        "abstain_reason": "NO_TRANSCRIPT"
+      },
+      "delivered_fields_hash": "sha256:d55cd3b81ef7cb6f57c7a1375efb2d1ca387531db23e1a2aaceff275d0a29136",
+      "transcript_hash": "sha256:d55cd3b81ef7cb6f57c7a1375efb2d1ca387531db23e1a2aaceff275d0a29136",
+      "approval_trail": [
+        {
+          "state": "in_review",
+          "actor": "verifier",
+          "ts": "2026-07-03T10:12:56.433411",
+          "reason": "Verifier approved"
+        },
+        {
+          "state": "approved",
+          "actor": "demo_auto",
+          "ts": "2026-07-03T10:12:56.433956",
+          "reason": "Manual approval"
+        }
+      ],
+      "agent_trace": [
+        {
+          "agent": "worker",
+          "model": "gpt-4o-mini",
+          "prompt_version": "1.0",
+          "tokens_in": null,
+          "tokens_out": null,
+          "cost_usd": 0.0005,
+          "latency_ms": 1.3339999999999999,
+          "retries": 0,
+          "transcript_hash": "sha256:d55cd3b81ef7cb6f57c7a1375efb2d1ca387531db23e1a2aaceff275d0a29136",
+          "status": "abstained"
+        },
+        {
+          "agent": "verifier",
+          "model": "gpt-4o-mini",
+          "prompt_version": "1.0",
+          "tokens_in": null,
+          "tokens_out": null,
+          "cost_usd": 0.0005,
+          "latency_ms": 50,
+          "retries": 0,
+          "transcript_hash": null,
+          "status": "ok",
+          "verdict": "pass"
+        }
+      ],
+      "status": "delivered"
+    },
+    {
+      "id": "REC-003",
+      "source_format": "feed",
+      "delivered_fields": {
+        "id": "REC-003",
+        "processed_amount": null,
+        "category_normalized": "UNKNOWN",
+        "approval_required": false,
+        "confidence_score": 0.0,
+        "notes_summary": "",
+        "abstain_reason": "NO_TRANSCRIPT"
+      },
+      "delivered_fields_hash": "sha256:6d7f92865f362d30296b3050f35ce622c56346945574dea2fb82640c6d366de2",
+      "transcript_hash": "sha256:6d7f92865f362d30296b3050f35ce622c56346945574dea2fb82640c6d366de2",
+      "approval_trail": [
+        {
+          "state": "in_review",
+          "actor": "verifier",
+          "ts": "2026-07-03T10:12:56.433426",
+          "reason": "Verifier approved"
+        },
+        {
+          "state": "approved",
+          "actor": "demo_auto",
+          "ts": "2026-07-03T10:12:56.433960",
+          "reason": "Manual approval"
+        }
+      ],
+      "agent_trace": [
+        {
+          "agent": "worker",
+          "model": "gpt-4o-mini",
+          "prompt_version": "1.0",
+          "tokens_in": null,
+          "tokens_out": null,
+          "cost_usd": 0.0005,
+          "latency_ms": 0.76,
+          "retries": 0,
+          "transcript_hash": "sha256:6d7f92865f362d30296b3050f35ce622c56346945574dea2fb82640c6d366de2",
+          "status": "abstained"
+        },
+        {
+          "agent": "verifier",
+          "model": "gpt-4o-mini",
+          "prompt_version": "1.0",
+          "tokens_in": null,
+          "tokens_out": null,
+          "cost_usd": 0.0005,
+          "latency_ms": 50,
+          "retries": 0,
+          "transcript_hash": null,
+          "status": "ok",
+          "verdict": "pass"
+        }
+      ],
+      "status": "delivered"
+    },
+    {
+      "id": "REC-004",
+      "source_format": "feed",
+      "delivered_fields": {
+        "id": "REC-004",
+        "processed_amount": null,
+        "category_normalized": "UNKNOWN",
+        "approval_required": false,
+        "confidence_score": 0.0,
+        "notes_summary": "",
+        "abstain_reason": "NO_TRANSCRIPT"
+      },
+      "delivered_fields_hash": "sha256:40c3bb7daeb5317e05ede537430dec820ccf162c89d991b6c660eb4e841bf9f2",
+      "transcript_hash": "sha256:40c3bb7daeb5317e05ede537430dec820ccf162c89d991b6c660eb4e841bf9f2",
+      "approval_trail": [
+        {
+          "state": "in_review",
+          "actor": "verifier",
+          "ts": "2026-07-03T10:12:56.433435",
+          "reason": "Verifier approved"
+        },
+        {
+          "state": "approved",
+          "actor": "demo_auto",
+          "ts": "2026-07-03T10:12:56.433962",
+          "reason": "Manual approval"
+        }
+      ],
+      "agent_trace": [
+        {
+          "agent": "worker",
+          "model": "gpt-4o-mini",
+          "prompt_version": "1.0",
+          "tokens_in": null,
+          "tokens_out": null,
+          "cost_usd": 0.0005,
+          "latency_ms": 0.333,
+          "retries": 0,
+          "transcript_hash": "sha256:40c3bb7daeb5317e05ede537430dec820ccf162c89d991b6c660eb4e841bf9f2",
+          "status": "abstained"
+        },
+        {
+          "agent": "verifier",
+          "model": "gpt-4o-mini",
+          "prompt_version": "1.0",
+          "tokens_in": null,
+          "tokens_out": null,
+          "cost_usd": 0.0005,
+          "latency_ms": 50,
+          "retries": 0,
+          "transcript_hash": null,
+          "status": "ok",
+          "verdict": "pass"
+        }
+      ],
+      "status": "delivered"
+    },
+    {
+      "id": "REC-005",
+      "source_format": "feed",
+      "delivered_fields": {
+        "id": "REC-005",
+        "processed_amount": null,
+        "category_normalized": "UNKNOWN",
+        "approval_required": false,
+        "confidence_score": 0.0,
+        "notes_summary": "",
+        "abstain_reason": "NO_TRANSCRIPT"
+      },
+      "delivered_fields_hash": "sha256:f1c18de7dac1ad4141ce162e0c4b2b90b8bf484007f9c08a6708a27bed0fccef",
+      "transcript_hash": "sha256:f1c18de7dac1ad4141ce162e0c4b2b90b8bf484007f9c08a6708a27bed0fccef",
+      "approval_trail": [
+        {
+          "state": "in_review",
+          "actor": "verifier",
+          "ts": "2026-07-03T10:12:56.433442",
+          "reason": "Verifier approved"
+        },
+        {
+          "state": "approved",
+          "actor": "demo_auto",
+          "ts": "2026-07-03T10:12:56.433964",
+          "reason": "Manual approval"
+        }
+      ],
+      "agent_trace": [
+        {
+          "agent": "worker",
+          "model": "gpt-4o-mini",
+          "prompt_version": "1.0",
+          "tokens_in": null,
+          "tokens_out": null,
+          "cost_usd": 0.0005,
+          "latency_ms": 1.038,
+          "retries": 0,
+          "transcript_hash": "sha256:f1c18de7dac1ad4141ce162e0c4b2b90b8bf484007f9c08a6708a27bed0fccef",
+          "status": "abstained"
+        },
+        {
+          "agent": "verifier",
+          "model": "gpt-4o-mini",
+          "prompt_version": "1.0",
+          "tokens_in": null,
+          "tokens_out": null,
+          "cost_usd": 0.0005,
+          "latency_ms": 50,
+          "retries": 0,
+          "transcript_hash": null,
+          "status": "ok",
+          "verdict": "pass"
+        }
+      ],
+      "status": "delivered"
+    },
+    {
+      "id": "REC-008",
+      "source_format": "feed",
+      "delivered_fields": {
+        "id": "REC-008",
+        "processed_amount": null,
+        "category_normalized": "UNKNOWN",
+        "approval_required": false,
+        "confidence_score": 0.0,
+        "notes_summary": "",
+        "abstain_reason": "NO_TRANSCRIPT"
+      },
+      "delivered_fields_hash": "sha256:8a5738dffba1ec9655c5b3c401b3b053331402736ed02870abbef827ca464d6c",
+      "transcript_hash": "sha256:8a5738dffba1ec9655c5b3c401b3b053331402736ed02870abbef827ca464d6c",
+      "approval_trail": [
+        {
+          "state": "in_review",
+          "actor": "verifier",
+          "ts": "2026-07-03T10:12:56.433451",
+          "reason": "Verifier approved"
+        },
+        {
+          "state": "approved",
+          "actor": "demo_auto",
+          "ts": "2026-07-03T10:12:56.433966",
+          "reason": "Manual approval"
+        }
+      ],
+      "agent_trace": [
+        {
+          "agent": "worker",
+          "model": "gpt-4o-mini",
+          "prompt_version": "1.0",
+          "tokens_in": null,
+          "tokens_out": null,
+          "cost_usd": 0.0005,
+          "latency_ms": 0.709,
+          "retries": 0,
+          "transcript_hash": "sha256:8a5738dffba1ec9655c5b3c401b3b053331402736ed02870abbef827ca464d6c",
+          "status": "abstained"
+        },
+        {
+          "agent": "verifier",
+          "model": "gpt-4o-mini",
+          "prompt_version": "1.0",
+          "tokens_in": null,
+          "tokens_out": null,
+          "cost_usd": 0.0005,
+          "latency_ms": 50,
+          "retries": 0,
+          "transcript_hash": null,
+          "status": "ok",
+          "verdict": "pass"
+        }
+      ],
+      "status": "delivered"
+    },
+    {
+      "id": "REC-009",
+      "source_format": "feed",
+      "delivered_fields": {
+        "id": "REC-009",
+        "processed_amount": null,
+        "category_normalized": "UNKNOWN",
+        "approval_required": false,
+        "confidence_score": 0.0,
+        "notes_summary": "",
+        "abstain_reason": "NO_TRANSCRIPT"
+      },
+      "delivered_fields_hash": "sha256:f326f7b33271e379ea6e73e11dffd27333045eabcdde158ba7b7fb06d5fbb49e",
+      "transcript_hash": "sha256:f326f7b33271e379ea6e73e11dffd27333045eabcdde158ba7b7fb06d5fbb49e",
+      "approval_trail": [
+        {
+          "state": "in_review",
+          "actor": "verifier",
+          "ts": "2026-07-03T10:12:56.433458",
+          "reason": "Verifier approved"
+        },
+        {
+          "state": "approved",
+          "actor": "demo_auto",
+          "ts": "2026-07-03T10:12:56.433968",
+          "reason": "Manual approval"
+        }
+      ],
+      "agent_trace": [
+        {
+          "agent": "worker",
+          "model": "gpt-4o-mini",
+          "prompt_version": "1.0",
+          "tokens_in": null,
+          "tokens_out": null,
+          "cost_usd": 0.0005,
+          "latency_ms": 1.149,
+          "retries": 0,
+          "transcript_hash": "sha256:f326f7b33271e379ea6e73e11dffd27333045eabcdde158ba7b7fb06d5fbb49e",
+          "status": "abstained"
+        },
+        {
+          "agent": "verifier",
+          "model": "gpt-4o-mini",
+          "prompt_version": "1.0",
+          "tokens_in": null,
+          "tokens_out": null,
+          "cost_usd": 0.0005,
+          "latency_ms": 50,
+          "retries": 0,
+          "transcript_hash": null,
+          "status": "ok",
+          "verdict": "pass"
+        }
+      ],
+      "status": "delivered"
+    },
+    {
+      "id": "REC-018",
+      "source_format": "feed",
+      "delivered_fields": {
+        "id": "REC-018",
+        "processed_amount": null,
+        "category_normalized": "UNKNOWN",
+        "approval_required": false,
+        "confidence_score": 0.0,
+        "notes_summary": "",
+        "abstain_reason": "NO_TRANSCRIPT"
+      },
+      "delivered_fields_hash": "sha256:b5dac51775d1ec3f2c87a8014771f132412db7fcf861465d3a8f4a53cba9fd89",
+      "transcript_hash": "sha256:b5dac51775d1ec3f2c87a8014771f132412db7fcf861465d3a8f4a53cba9fd89",
+      "approval_trail": [
+        {
+          "state": "in_review",
+          "actor": "verifier",
+          "ts": "2026-07-03T10:12:56.433467",
+          "reason": "Verifier approved"
+        },
+        {
+          "state": "approved",
+          "actor": "demo_auto",
+          "ts": "2026-07-03T10:12:56.433969",
+          "reason": "Manual approval"
+        }
+      ],
+      "agent_trace": [
+        {
+          "agent": "worker",
+          "model": "gpt-4o-mini",
+          "prompt_version": "1.0",
+          "tokens_in": null,
+          "tokens_out": null,
+          "cost_usd": 0.0005,
+          "latency_ms": 1.488,
+          "retries": 0,
+          "transcript_hash": "sha256:b5dac51775d1ec3f2c87a8014771f132412db7fcf861465d3a8f4a53cba9fd89",
+          "status": "abstained"
+        },
+        {
+          "agent": "verifier",
+          "model": "gpt-4o-mini",
+          "prompt_version": "1.0",
+          "tokens_in": null,
+          "tokens_out": null,
+          "cost_usd": 0.0005,
+          "latency_ms": 50,
+          "retries": 0,
+          "transcript_hash": null,
+          "status": "ok",
+          "verdict": "pass"
+        }
+      ],
+      "status": "delivered"
+    },
+    {
+      "id": "REC-019",
+      "source_format": "feed",
+      "delivered_fields": {
+        "id": "REC-019",
+        "processed_amount": null,
+        "category_normalized": "UNKNOWN",
+        "approval_required": false,
+        "confidence_score": 0.0,
+        "notes_summary": "",
+        "abstain_reason": "NO_TRANSCRIPT"
+      },
+      "delivered_fields_hash": "sha256:accab56664dcc44a884805177f399ebbc6c345a237186ce8342a4cd8f384f436",
+      "transcript_hash": "sha256:accab56664dcc44a884805177f399ebbc6c345a237186ce8342a4cd8f384f436",
+      "approval_trail": [
+        {
+          "state": "in_review",
+          "actor": "verifier",
+          "ts": "2026-07-03T10:12:56.433682",
+          "reason": "Verifier approved"
+        },
+        {
+          "state": "approved",
+          "actor": "demo_auto",
+          "ts": "2026-07-03T10:12:56.433971",
+          "reason": "Manual approval"
+        }
+      ],
+      "agent_trace": [
+        {
+          "agent": "worker",
+          "model": "gpt-4o-mini",
+          "prompt_version": "1.0",
+          "tokens_in": null,
+          "tokens_out": null,
+          "cost_usd": 0.0005,
+          "latency_ms": 1.135,
+          "retries": 0,
+          "transcript_hash": "sha256:accab56664dcc44a884805177f399ebbc6c345a237186ce8342a4cd8f384f436",
+          "status": "abstained"
+        },
+        {
+          "agent": "verifier",
+          "model": "gpt-4o-mini",
+          "prompt_version": "1.0",
+          "tokens_in": null,
+          "tokens_out": null,
+          "cost_usd": 0.0005,
+          "latency_ms": 50,
+          "retries": 0,
+          "transcript_hash": null,
+          "status": "ok",
+          "verdict": "pass"
+        }
+      ],
+      "status": "delivered"
+    },
+    {
+      "id": "REC-020",
+      "source_format": "feed",
+      "delivered_fields": {
+        "id": "REC-020",
+        "processed_amount": null,
+        "category_normalized": "UNKNOWN",
+        "approval_required": false,
+        "confidence_score": 0.0,
+        "notes_summary": "",
+        "abstain_reason": "NO_TRANSCRIPT"
+      },
+      "delivered_fields_hash": "sha256:824f075fb9fc7c1e4d6612c21a8457612d072b5d145af1f3f35e00b89cc3b013",
+      "transcript_hash": "sha256:824f075fb9fc7c1e4d6612c21a8457612d072b5d145af1f3f35e00b89cc3b013",
+      "approval_trail": [
+        {
+          "state": "in_review",
+          "actor": "verifier",
+          "ts": "2026-07-03T10:12:56.433710",
+          "reason": "Verifier approved"
+        },
+        {
+          "state": "approved",
+          "actor": "demo_auto",
+          "ts": "2026-07-03T10:12:56.433972",
+          "reason": "Manual approval"
+        }
+      ],
+      "agent_trace": [
+        {
+          "agent": "worker",
+          "model": "gpt-4o-mini",
+          "prompt_version": "1.0",
+          "tokens_in": null,
+          "tokens_out": null,
+          "cost_usd": 0.0005,
+          "latency_ms": 0.741,
+          "retries": 0,
+          "transcript_hash": "sha256:824f075fb9fc7c1e4d6612c21a8457612d072b5d145af1f3f35e00b89cc3b013",
+          "status": "abstained"
+        },
+        {
+          "agent": "verifier",
+          "model": "gpt-4o-mini",
+          "prompt_version": "1.0",
+          "tokens_in": null,
+          "tokens_out": null,
+          "cost_usd": 0.0005,
+          "latency_ms": 50,
+          "retries": 0,
+          "transcript_hash": null,
+          "status": "ok",
+          "verdict": "pass"
+        }
+      ],
+      "status": "delivered"
+    },
+    {
+      "id": "REC-006",
+      "source_format": "eml",
+      "delivered_fields": {
+        "id": "REC-006",
+        "processed_amount": null,
+        "category_normalized": "UNKNOWN",
+        "approval_required": false,
+        "confidence_score": 0.0,
+        "notes_summary": "",
+        "abstain_reason": "NO_TRANSCRIPT"
+      },
+      "delivered_fields_hash": "sha256:49ec11db5006fa2c63f8e604fd234f4603f04341d17fb0326b9f3ecf0b09ac51",
+      "transcript_hash": "sha256:49ec11db5006fa2c63f8e604fd234f4603f04341d17fb0326b9f3ecf0b09ac51",
+      "approval_trail": [
+        {
+          "state": "in_review",
+          "actor": "verifier",
+          "ts": "2026-07-03T10:12:56.433720",
+          "reason": "Verifier approved"
+        },
+        {
+          "state": "approved",
+          "actor": "demo_auto",
+          "ts": "2026-07-03T10:12:56.433974",
+          "reason": "Manual approval"
+        }
+      ],
+      "agent_trace": [
+        {
+          "agent": "worker",
+          "model": "gpt-4o-mini",
+          "prompt_version": "1.0",
+          "tokens_in": null,
+          "tokens_out": null,
+          "cost_usd": 0.0005,
+          "latency_ms": 0.447,
+          "retries": 0,
+          "transcript_hash": "sha256:49ec11db5006fa2c63f8e604fd234f4603f04341d17fb0326b9f3ecf0b09ac51",
+          "status": "abstained"
+        },
+        {
+          "agent": "verifier",
+          "model": "gpt-4o-mini",
+          "prompt_version": "1.0",
+          "tokens_in": null,
+          "tokens_out": null,
+          "cost_usd": 0.0005,
+          "latency_ms": 50,
+          "retries": 0,
+          "transcript_hash": null,
+          "status": "ok",
+          "verdict": "pass"
+        }
+      ],
+      "status": "delivered"
+    },
+    {
+      "id": "REC-007",
+      "source_format": "pdf",
+      "delivered_fields": {
+        "id": "REC-007",
+        "processed_amount": null,
+        "category_normalized": "UNKNOWN",
+        "approval_required": false,
+        "confidence_score": 0.0,
+        "notes_summary": "",
+        "abstain_reason": "NO_TRANSCRIPT"
+      },
+      "delivered_fields_hash": "sha256:07ab5601f87184c10667a59be299f2213c9ad5c16465818300ec6986b077f012",
+      "transcript_hash": "sha256:07ab5601f87184c10667a59be299f2213c9ad5c16465818300ec6986b077f012",
+      "approval_trail": [
+        {
+          "state": "in_review",
+          "actor": "verifier",
+          "ts": "2026-07-03T10:12:56.433732",
+          "reason": "Verifier approved"
+        },
+        {
+          "state": "approved",
+          "actor": "demo_auto",
+          "ts": "2026-07-03T10:12:56.433976",
+          "reason": "Manual approval"
+        }
+      ],
+      "agent_trace": [
+        {
+          "agent": "worker",
+          "model": "gpt-4o",
+          "prompt_version": "1.0",
+          "tokens_in": null,
+          "tokens_out": null,
+          "cost_usd": 0.005,
+          "latency_ms": 0.196,
+          "retries": 0,
+          "transcript_hash": "sha256:07ab5601f87184c10667a59be299f2213c9ad5c16465818300ec6986b077f012",
+          "status": "abstained"
+        },
+        {
+          "agent": "verifier",
+          "model": "gpt-4o-mini",
+          "prompt_version": "1.0",
+          "tokens_in": null,
+          "tokens_out": null,
+          "cost_usd": 0.0005,
+          "latency_ms": 50,
+          "retries": 0,
+          "transcript_hash": null,
+          "status": "ok",
+          "verdict": "pass"
+        }
+      ],
+      "status": "delivered"
+    },
+    {
+      "id": "REC-010",
+      "source_format": "pdf",
+      "delivered_fields": {
+        "id": "REC-010",
+        "processed_amount": null,
+        "category_normalized": "UNKNOWN",
+        "approval_required": false,
+        "confidence_score": 0.0,
+        "notes_summary": "",
+        "abstain_reason": "NO_TRANSCRIPT"
+      },
+      "delivered_fields_hash": "sha256:f4d1ea59efdb2ba1c30ebb6b330074a4b93e0d50c8530e658f760ac39d69da28",
+      "transcript_hash": "sha256:f4d1ea59efdb2ba1c30ebb6b330074a4b93e0d50c8530e658f760ac39d69da28",
+      "approval_trail": [
+        {
+          "state": "in_review",
+          "actor": "verifier",
+          "ts": "2026-07-03T10:12:56.433739",
+          "reason": "Verifier approved"
+        },
+        {
+          "state": "approved",
+          "actor": "demo_auto",
+          "ts": "2026-07-03T10:12:56.433977",
+          "reason": "Manual approval"
+        }
+      ],
+      "agent_trace": [
+        {
+          "agent": "worker",
+          "model": "gpt-4o",
+          "prompt_version": "1.0",
+          "tokens_in": null,
+          "tokens_out": null,
+          "cost_usd": 0.005,
+          "latency_ms": 1.2899999999999998,
+          "retries": 0,
+          "transcript_hash": "sha256:f4d1ea59efdb2ba1c30ebb6b330074a4b93e0d50c8530e658f760ac39d69da28",
+          "status": "abstained"
+        },
+        {
+          "agent": "verifier",
+          "model": "gpt-4o-mini",
+          "prompt_version": "1.0",
+          "tokens_in": null,
+          "tokens_out": null,
+          "cost_usd": 0.0005,
+          "latency_ms": 50,
+          "retries": 0,
+          "transcript_hash": null,
+          "status": "ok",
+          "verdict": "pass"
+        }
+      ],
+      "status": "delivered"
+    },
+    {
+      "id": "REC-014",
+      "source_format": "eml",
+      "delivered_fields": {
+        "id": "REC-014",
+        "processed_amount": null,
+        "category_normalized": "UNKNOWN",
+        "approval_required": false,
+        "confidence_score": 0.0,
+        "notes_summary": "",
+        "abstain_reason": "NO_TRANSCRIPT"
+      },
+      "delivered_fields_hash": "sha256:6cce54feb66e9e5d33315b7ea71537ecdf97ff1d87b64caefb319f6a6bbae748",
+      "transcript_hash": "sha256:6cce54feb66e9e5d33315b7ea71537ecdf97ff1d87b64caefb319f6a6bbae748",
+      "approval_trail": [
+        {
+          "state": "in_review",
+          "actor": "verifier",
+          "ts": "2026-07-03T10:12:56.433754",
+          "reason": "Verifier approved"
+        },
+        {
+          "state": "approved",
+          "actor": "demo_auto",
+          "ts": "2026-07-03T10:12:56.433979",
+          "reason": "Manual approval"
+        }
+      ],
+      "agent_trace": [
+        {
+          "agent": "worker",
+          "model": "gpt-4o-mini",
+          "prompt_version": "1.0",
+          "tokens_in": null,
+          "tokens_out": null,
+          "cost_usd": 0.0005,
+          "latency_ms": 0.47600000000000003,
+          "retries": 0,
+          "transcript_hash": "sha256:6cce54feb66e9e5d33315b7ea71537ecdf97ff1d87b64caefb319f6a6bbae748",
+          "status": "abstained"
+        },
+        {
+          "agent": "verifier",
+          "model": "gpt-4o-mini",
+          "prompt_version": "1.0",
+          "tokens_in": null,
+          "tokens_out": null,
+          "cost_usd": 0.0005,
+          "latency_ms": 50,
+          "retries": 0,
+          "transcript_hash": null,
+          "status": "ok",
+          "verdict": "pass"
+        }
+      ],
+      "status": "delivered"
+    },
+    {
+      "id": "REC-015",
+      "source_format": "pdf",
+      "delivered_fields": {
+        "id": "REC-015",
+        "processed_amount": null,
+        "category_normalized": "UNKNOWN",
+        "approval_required": false,
+        "confidence_score": 0.0,
+        "notes_summary": "",
+        "abstain_reason": "NO_TRANSCRIPT"
+      },
+      "delivered_fields_hash": "sha256:54b061dced9ccd77265ab0126a71596b6e4f4a2b2e9e621b7236531a95e1f6fa",
+      "transcript_hash": "sha256:54b061dced9ccd77265ab0126a71596b6e4f4a2b2e9e621b7236531a95e1f6fa",
+      "approval_trail": [
+        {
+          "state": "in_review",
+          "actor": "verifier",
+          "ts": "2026-07-03T10:12:56.433760",
+          "reason": "Verifier approved"
+        },
+        {
+          "state": "approved",
+          "actor": "demo_auto",
+          "ts": "2026-07-03T10:12:56.433981",
+          "reason": "Manual approval"
+        }
+      ],
+      "agent_trace": [
+        {
+          "agent": "worker",
+          "model": "gpt-4o",
+          "prompt_version": "1.0",
+          "tokens_in": null,
+          "tokens_out": null,
+          "cost_usd": 0.005,
+          "latency_ms": 0.5630000000000001,
+          "retries": 0,
+          "transcript_hash": "sha256:54b061dced9ccd77265ab0126a71596b6e4f4a2b2e9e621b7236531a95e1f6fa",
+          "status": "abstained"
+        },
+        {
+          "agent": "verifier",
+          "model": "gpt-4o-mini",
+          "prompt_version": "1.0",
+          "tokens_in": null,
+          "tokens_out": null,
+          "cost_usd": 0.0005,
+          "latency_ms": 50,
+          "retries": 0,
+          "transcript_hash": null,
+          "status": "ok",
+          "verdict": "pass"
+        }
+      ],
+      "status": "delivered"
+    },
+    {
+      "id": "REC-016",
+      "source_format": "eml",
+      "delivered_fields": {
+        "id": "REC-016",
+        "processed_amount": null,
+        "category_normalized": "UNKNOWN",
+        "approval_required": false,
+        "confidence_score": 0.0,
+        "notes_summary": "",
+        "abstain_reason": "NO_TRANSCRIPT"
+      },
+      "delivered_fields_hash": "sha256:6e99a1457b3678f4d838db8de2871fcb969f08c3ed24148b819ed973ad2a0096",
+      "transcript_hash": "sha256:6e99a1457b3678f4d838db8de2871fcb969f08c3ed24148b819ed973ad2a0096",
+      "approval_trail": [
+        {
+          "state": "in_review",
+          "actor": "verifier",
+          "ts": "2026-07-03T10:12:56.433767",
+          "reason": "Verifier approved"
+        },
+        {
+          "state": "approved",
+          "actor": "demo_auto",
+          "ts": "2026-07-03T10:12:56.433982",
+          "reason": "Manual approval"
+        }
+      ],
+      "agent_trace": [
+        {
+          "agent": "worker",
+          "model": "gpt-4o",
+          "prompt_version": "1.0",
+          "tokens_in": null,
+          "tokens_out": null,
+          "cost_usd": 0.005,
+          "latency_ms": 0.626,
+          "retries": 0,
+          "transcript_hash": "sha256:6e99a1457b3678f4d838db8de2871fcb969f08c3ed24148b819ed973ad2a0096",
+          "status": "abstained"
+        },
+        {
+          "agent": "verifier",
+          "model": "gpt-4o-mini",
+          "prompt_version": "1.0",
+          "tokens_in": null,
+          "tokens_out": null,
+          "cost_usd": 0.0005,
+          "latency_ms": 50,
+          "retries": 0,
+          "transcript_hash": null,
+          "status": "ok",
+          "verdict": "pass"
+        }
+      ],
+      "status": "delivered"
+    },
+    {
+      "id": "REC-017",
+      "source_format": "pdf",
+      "delivered_fields": {
+        "id": "REC-017",
+        "processed_amount": null,
+        "category_normalized": "UNKNOWN",
+        "approval_required": false,
+        "confidence_score": 0.0,
+        "notes_summary": "",
+        "abstain_reason": "NO_TRANSCRIPT"
+      },
+      "delivered_fields_hash": "sha256:3e37055a293a8a4c6f47be268e9e77bee50237b2c25e5bf4efb15cd9d4b59a8f",
+      "transcript_hash": "sha256:3e37055a293a8a4c6f47be268e9e77bee50237b2c25e5bf4efb15cd9d4b59a8f",
+      "approval_trail": [
+        {
+          "state": "in_review",
+          "actor": "verifier",
+          "ts": "2026-07-03T10:12:56.433775",
+          "reason": "Verifier approved"
+        },
+        {
+          "state": "approved",
+          "actor": "demo_auto",
+          "ts": "2026-07-03T10:12:56.433984",
+          "reason": "Manual approval"
+        }
+      ],
+      "agent_trace": [
+        {
+          "agent": "worker",
+          "model": "gpt-4o",
+          "prompt_version": "1.0",
+          "tokens_in": null,
+          "tokens_out": null,
+          "cost_usd": 0.005,
+          "latency_ms": 0.527,
+          "retries": 0,
+          "transcript_hash": "sha256:3e37055a293a8a4c6f47be268e9e77bee50237b2c25e5bf4efb15cd9d4b59a8f",
+          "status": "abstained"
+        },
+        {
+          "agent": "verifier",
+          "model": "gpt-4o-mini",
+          "prompt_version": "1.0",
+          "tokens_in": null,
+          "tokens_out": null,
+          "cost_usd": 0.0005,
+          "latency_ms": 50,
+          "retries": 0,
+          "transcript_hash": null,
+          "status": "ok",
+          "verdict": "pass"
+        }
+      ],
+      "status": "delivered"
+    },
+    {
+      "id": "REC-011",
+      "source_format": "feed",
+      "status": "exception",
+      "reason_code": "STALE",
+      "reason_class": "A",
+      "approval_trail": [],
+      "agent_trace": [
+        {
+          "agent": "orchestrator",
+          "model": null,
+          "prompt_version": "1.0",
+          "tokens_in": null,
+          "tokens_out": null,
+          "cost_usd": 0,
+          "latency_ms": 0,
+          "retries": 0,
+          "transcript_hash": null,
+          "status": "routed",
+          "verdict": null
+        }
+      ]
+    },
+    {
+      "id": "REC-012",
+      "source_format": "feed",
+      "status": "exception",
+      "reason_code": "MISSING_INPUT",
+      "reason_class": "A",
+      "approval_trail": [],
+      "agent_trace": [
+        {
+          "agent": "orchestrator",
+          "model": null,
+          "prompt_version": "1.0",
+          "tokens_in": null,
+          "tokens_out": null,
+          "cost_usd": 0,
+          "latency_ms": 0,
+          "retries": 0,
+          "transcript_hash": null,
+          "status": "routed",
+          "verdict": null
+        }
+      ]
+    },
+    {
+      "id": "REC-013",
+      "source_format": "feed",
+      "status": "exception",
+      "reason_code": "OUTLIER",
+      "reason_class": "A",
+      "approval_trail": [],
+      "agent_trace": [
+        {
+          "agent": "orchestrator",
+          "model": null,
+          "prompt_version": "1.0",
+          "tokens_in": null,
+          "tokens_out": null,
+          "cost_usd": 0,
+          "latency_ms": 0,
+          "retries": 0,
+          "transcript_hash": null,
+          "status": "routed",
+          "verdict": null
+        }
+      ]
+    },
+    {
+      "id": "REC-021",
+      "source_format": "feed",
+      "status": "exception",
+      "reason_code": "LOW_CONFIDENCE",
+      "reason_class": "A",
+      "approval_trail": [],
+      "agent_trace": [
+        {
+          "agent": "orchestrator",
+          "model": null,
+          "prompt_version": "1.0",
+          "tokens_in": null,
+          "tokens_out": null,
+          "cost_usd": 0,
+          "latency_ms": 0,
+          "retries": 0,
+          "transcript_hash": null,
+          "status": "routed",
+          "verdict": null
+        }
+      ]
+    },
+    {
+      "id": "REC-022",
+      "source_format": "feed",
+      "status": "exception",
+      "reason_code": "INJECTION_BLOCKED",
+      "reason_class": "A",
+      "approval_trail": [],
+      "agent_trace": [
+        {
+          "agent": "orchestrator",
+          "model": null,
+          "prompt_version": "1.0",
+          "tokens_in": null,
+          "tokens_out": null,
+          "cost_usd": 0,
+          "latency_ms": 0,
+          "retries": 0,
+          "transcript_hash": null,
+          "status": "routed",
+          "verdict": null
+        }
+      ]
+    },
+    {
+      "id": "REC-007",
+      "source_format": "pdf",
+      "status": "exception",
+      "reason_code": "SCHEMA_DRIFT",
+      "reason_class": "B",
+      "approval_trail": [],
+      "agent_trace": [
+        {
+          "agent": "orchestrator",
+          "model": null,
+          "prompt_version": "1.0",
+          "tokens_in": null,
+          "tokens_out": null,
+          "cost_usd": 0,
+          "latency_ms": 0,
+          "retries": 0,
+          "transcript_hash": null,
+          "status": "routed",
+          "verdict": null
+        }
+      ]
+    },
+    {
+      "id": "REC-010",
+      "source_format": "pdf",
+      "status": "exception",
+      "reason_code": "SCHEMA_DRIFT",
+      "reason_class": "B",
+      "approval_trail": [],
+      "agent_trace": [
+        {
+          "agent": "orchestrator",
+          "model": null,
+          "prompt_version": "1.0",
+          "tokens_in": null,
+          "tokens_out": null,
+          "cost_usd": 0,
+          "latency_ms": 0,
+          "retries": 0,
+          "transcript_hash": null,
+          "status": "routed",
+          "verdict": null
+        }
+      ]
+    },
+    {
+      "id": "REC-015",
+      "source_format": "pdf",
+      "status": "exception",
+      "reason_code": "SCHEMA_DRIFT",
+      "reason_class": "B",
+      "approval_trail": [],
+      "agent_trace": [
+        {
+          "agent": "orchestrator",
+          "model": null,
+          "prompt_version": "1.0",
+          "tokens_in": null,
+          "tokens_out": null,
+          "cost_usd": 0,
+          "latency_ms": 0,
+          "retries": 0,
+          "transcript_hash": null,
+          "status": "routed",
+          "verdict": null
+        }
+      ]
+    },
+    {
+      "id": "REC-017",
+      "source_format": "pdf",
+      "status": "exception",
+      "reason_code": "SUPERSEDED_VERSION",
+      "reason_class": "B",
+      "approval_trail": [],
+      "agent_trace": [
+        {
+          "agent": "orchestrator",
+          "model": null,
+          "prompt_version": "1.0",
+          "tokens_in": null,
+          "tokens_out": null,
+          "cost_usd": 0,
+          "latency_ms": 0,
+          "retries": 0,
+          "transcript_hash": null,
+          "status": "routed",
+          "verdict": null
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "seq": 0,
+      "ts": "2026-07-03T10:12:56.396550",
+      "actor": "intake_stage",
+      "action": "intake_complete",
+      "record_id": null
+    },
+    {
+      "seq": 1,
+      "ts": "2026-07-03T10:12:56.400619",
+      "actor": "orchestration_stage",
+      "action": "orchestration_complete",
+      "record_id": null
+    },
+    {
+      "seq": 2,
+      "ts": "2026-07-03T10:12:56.432926",
+      "actor": "assembly_stage",
+      "action": "assembly_complete",
+      "record_id": null
+    },
+    {
+      "seq": 3,
+      "ts": "2026-07-03T10:12:56.433779",
+      "actor": "review_stage",
+      "action": "review_complete",
+      "record_id": null
+    },
+    {
+      "seq": 4,
+      "ts": "2026-07-03T10:12:56.434043",
+      "actor": "delivery_stage",
+      "action": "delivery_start",
+      "record_id": null
+    }
+  ],
+  "_immutable": true
+}

@@ -1,0 +1,21 @@
+{
+  "agent": "worker",
+  "model": "gpt-4o",
+  "prompt_version": "1.0",
+  "request": {
+    "id": "REC-007",
+    "use_cheap_model": true
+  },
+  "response": {
+    "id": "REC-007",
+    "processed_amount": null,
+    "category_normalized": "UNKNOWN",
+    "approval_required": false,
+    "confidence_score": 0.0,
+    "notes_summary": "",
+    "abstain_reason": "NO_TRANSCRIPT"
+  },
+  "delivered_fields_hash": "sha256:07ab5601f87184c10667a59be299f2213c9ad5c16465818300ec6986b077f012",
+  "timestamp": "2026-07-02T16:55:18.805202",
+  "response_hash": "sha256:07ab5601f87184c10667a59be299f2213c9ad5c16465818300ec6986b077f012"
+}

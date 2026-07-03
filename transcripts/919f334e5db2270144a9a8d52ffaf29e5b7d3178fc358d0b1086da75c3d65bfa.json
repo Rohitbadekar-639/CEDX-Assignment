@@ -1,0 +1,24 @@
+{
+  "agent": "worker",
+  "model": "gpt-4o-mini",
+  "prompt_version": "1.0",
+  "request": {
+    "id": "W-008",
+    "owner": "test",
+    "deadline": "2026-12-31",
+    "amount": 1500,
+    "category": "ONBOARDING",
+    "notes": "Standard onboarding"
+  },
+  "response": {
+    "id": "W-008",
+    "processed_amount": 1500,
+    "category_normalized": "ONBOARDING",
+    "approval_required": false,
+    "confidence_score": 1.0,
+    "notes_summary": "Standard onboarding"
+  },
+  "delivered_fields_hash": "sha256:919f334e5db2270144a9a8d52ffaf29e5b7d3178fc358d0b1086da75c3d65bfa",
+  "timestamp": "2026-07-03T12:26:13.304918",
+  "response_hash": "sha256:919f334e5db2270144a9a8d52ffaf29e5b7d3178fc358d0b1086da75c3d65bfa"
+}

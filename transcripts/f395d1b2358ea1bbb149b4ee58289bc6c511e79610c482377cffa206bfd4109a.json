@@ -1,0 +1,24 @@
+{
+  "agent": "worker",
+  "model": "gpt-4o-mini",
+  "prompt_version": "1.0",
+  "request": {
+    "id": "W-004",
+    "owner": "test",
+    "deadline": "2026-12-31",
+    "amount": 50000,
+    "category": "REPORT",
+    "notes": "High value report"
+  },
+  "response": {
+    "id": "W-004",
+    "processed_amount": 50000,
+    "category_normalized": "REPORT",
+    "approval_required": true,
+    "confidence_score": 1.0,
+    "notes_summary": "High value report"
+  },
+  "delivered_fields_hash": "sha256:f395d1b2358ea1bbb149b4ee58289bc6c511e79610c482377cffa206bfd4109a",
+  "timestamp": "2026-07-03T12:26:13.301331",
+  "response_hash": "sha256:f395d1b2358ea1bbb149b4ee58289bc6c511e79610c482377cffa206bfd4109a"
+}

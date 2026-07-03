@@ -1,0 +1,24 @@
+{
+  "agent": "worker",
+  "model": "gpt-4o-mini",
+  "prompt_version": "1.0",
+  "request": {
+    "id": "W-006",
+    "owner": "test",
+    "deadline": "2026-12-31",
+    "amount": 3000,
+    "category": "INTAKE",
+    "notes": "New client"
+  },
+  "response": {
+    "id": "W-006",
+    "processed_amount": 3000,
+    "category_normalized": "INTAKE",
+    "approval_required": false,
+    "confidence_score": 1.0,
+    "notes_summary": "New client"
+  },
+  "delivered_fields_hash": "sha256:7dd0d7acc086e77d8535cd7dd39bd5bc77f630923e5554f10abed58658f245b0",
+  "timestamp": "2026-07-03T12:26:13.303225",
+  "response_hash": "sha256:7dd0d7acc086e77d8535cd7dd39bd5bc77f630923e5554f10abed58658f245b0"
+}

@@ -1,0 +1,24 @@
+{
+  "agent": "worker",
+  "model": "gpt-4o-mini",
+  "prompt_version": "1.0",
+  "request": {
+    "id": "W-010",
+    "owner": "test",
+    "deadline": "2026-12-31",
+    "amount": 25000,
+    "category": "RENEWAL",
+    "notes": "Annual renewal"
+  },
+  "response": {
+    "id": "W-010",
+    "processed_amount": 25000,
+    "category_normalized": "RENEWAL",
+    "approval_required": false,
+    "confidence_score": 1.0,
+    "notes_summary": "Annual renewal"
+  },
+  "delivered_fields_hash": "sha256:58eb566e3af1d06ebd7c0df8dc2e82354028b5cd56cee39a72594c77af6e566e",
+  "timestamp": "2026-07-03T12:26:13.308948",
+  "response_hash": "sha256:58eb566e3af1d06ebd7c0df8dc2e82354028b5cd56cee39a72594c77af6e566e"
+}
